@@ -4,3 +4,10 @@ dist
 server/public
 vite.config.ts.*
 *.tar.gz
+
+# Local credentials and private uploads
+.git-credentials
+.env
+/attached_assets/Pasted*.txt
+/attached_assets/Screenshot*
+/attached_assets/image_[0-9]*.png
